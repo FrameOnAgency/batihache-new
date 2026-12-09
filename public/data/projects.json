@@ -205,6 +205,41 @@
       "description": "Réalisation d'un lucarne en bois équarrie à la hache. Bois de châtaigner provenant de la foret proche.",
       "image": "/images/atypique/DSCF6804.JPG",
       "date": "2026-06-15"
+    },
+    {
+      "title": "Mezzanine Blue",
+      "category": "atypique",
+      "description": "Rénovation intérieur après pose de la lucarne. Enduit à la chaux et parquet en chêne massif",
+      "image": "/images/20260716_111654-1-.jpg",
+      "id": "a9"
+    },
+    {
+      "id": "a5",
+      "title": "Grange maraîcher (avant)",
+      "category": "atypique",
+      "description": "Grange maraîcher en mauvaise condition. Les murs ont cédé et le bâtiment risque de tombé. \n",
+      "image": "/images/1-1-.jpg"
+    },
+    {
+      "id": "a8",
+      "title": "Grange maraîcher (aprés)",
+      "category": "atypique",
+      "image": "/images/20260929_125519-1-.jpg",
+      "description": "La grange a été entièrement démontée afin de permettre l’accès aux murs et leur restauration par les maçons.\nLes pièces de bois ont été numérotées à l’aide des signes de charpente afin de faciliter leur remontage. Dans la forêt voisine, nous avons taillé et équarri les nouvelles pièces de bois destinées à remplacer celles qui avaient été endommagées par le temps.\nSur le chantier, nous avons remonté les différentes fermes et façades de la structure afin d’y intégrer les nouvelles pièces de bois.\nUne fois ces travaux terminés, la structure a été remontée sur son nouveau soubassement en pierre."
+    },
+    {
+      "id": "a6",
+      "title": "Grange maraîcher (après)",
+      "category": "atypique",
+      "description": "La grange a été entièrement démontée afin de permettre l’accès aux murs et leur restauration par les maçons.\nLes pièces de bois ont été numérotées à l’aide des signes de charpente afin de faciliter leur remontage. Dans la forêt voisine, nous avons taillé et équarri les nouvelles pièces de bois destinées à remplacer celles qui avaient été endommagées par le temps.\nSur le chantier, nous avons remonté les différentes fermes et façades de la structure afin d’y intégrer les nouvelles pièces de bois.\nUne fois ces travaux terminés, la structure a été remontée sur son nouveau soubassement en pierre.",
+      "image": "/images/20261012_112643-1-.jpg"
+    },
+    {
+      "image": "/images/20261012_112601-1-.jpg",
+      "description": "La grange a été entièrement démontée afin de permettre l’accès aux murs et leur restauration par les maçons.\nLes pièces de bois ont été numérotées à l’aide des signes de charpente afin de faciliter leur remontage. Dans la forêt voisine, nous avons taillé et équarri les nouvelles pièces de bois destinées à remplacer celles qui avaient été endommagées par le temps.\nSur le chantier, nous avons remonté les différentes fermes et façades de la structure afin d’y intégrer les nouvelles pièces de bois.\nUne fois ces travaux terminés, la structure a été remontée sur son nouveau soubassement en pierre.",
+      "title": "Grange maraîcher (aprés)",
+      "category": "atypique",
+      "id": "a7"
     }
   ]
 }
