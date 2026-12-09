@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "c1",
-      "title": "Pavillon Wycart",
+      "title": "Pavillon ",
       "category": "construction",
       "description": "Structure conçue selon les assemblages bois traditionnels. Un ouvrage robuste et intemporel avec melange de essence: Douglas et Epiceà",
       "image": "/images/construction/wycart.jpg",
@@ -12,7 +12,7 @@
       "id": "c2",
       "title": "Art de l'Assemblage Bois-Bois",
       "category": "construction",
-      "description": "Détail technique d'un assemblage traditionnel complexe.",
+      "description": "Détail technique d'un assemblage traditionnel trait de jupiter sur bois equarrie à la hache",
       "image": "/images/gallerie/assemblage.jpg",
       "date": "2026-06-02"
     },
@@ -20,7 +20,7 @@
       "id": "c3",
       "title": "Mortaises traditionnelles",
       "category": "construction",
-      "description": "Mortaises façonnés à l'atelier.",
+      "description": "Mortaises façonnés à l'atelier sur bois equarrie à la hache",
       "image": "/images/gallerie/assemblaggi.jpg",
       "date": "2026-06-05"
     },
@@ -34,7 +34,7 @@
     },
     {
       "id": "r1",
-      "title": "Rénovation de la Charpente Mongardain",
+      "title": "Rénovation de la Charpente et de la Couverture à Mongarain",
       "category": "renovation",
       "description": "Restauration de la toiture d'une grange.",
       "image": "/images/renovation/Mongardain.jpg",
@@ -42,56 +42,48 @@
     },
     {
       "id": "r2",
-      "title": "Grange ",
+      "title": "Rénovation de la Charpente et de la Couverture à Mongarain",
       "category": "renovation",
       "description": "Renovation d'une toiture de grange paysanne",
-      "image": "/images/renovation/Mongarain.jpg",
+      "image": "/images/20250619_144950-1-.jpg",
       "date": "2026-02-28"
+    },
+    {
+      "id": "r5",
+      "title": "Balcon suspendu",
+      "category": "construction",
+      "description": "Première fase de la création du nouveau Balcon",
+      "image": "/images/gallerie/balcon 1.2.jpg",
+      "date": "2026-03-06"
     },
     {
       "id": "r3",
       "title": "Balcon Suspendu",
-      "category": "renovation",
+      "category": "construction",
       "description": "Fabrication d'un balcon suspendu.",
       "image": "/images/renovation/balcon 1.1.jpg",
       "date": "2026-03-05"
     },
     {
+      "id": "r6",
+      "title": "Balcon traditionnel",
+      "category": "construction",
+      "description": "Vue rapprochée d'un balcon traditionnel dans la fase de montage",
+      "image": "/images/gallerie/balcon 2.2.jpg",
+      "date": "2026-03-07"
+    },
+    {
       "id": "r4",
       "title": "Balcon Traditionnel ",
-      "category": "renovation",
+      "category": "construction",
       "description": "Vue d'ensemble du balcon restauré s'intégrant parfaitement dans l'architecture locale en pierre sèche.",
       "image": "/images/renovation/balcon 2.3.jpg",
       "date": "2026-03-08"
     },
     {
-      "id": "r5",
-      "title": "Balcon suspendu",
-      "category": "renovation",
-      "description": "Ajustement précis sous les entraits pour assurer l'écoulement des eaux et la longévité de l'ouvrage.",
-      "image": "/images/gallerie/balcon 1.2.jpg",
-      "date": "2026-03-06"
-    },
-    {
-      "id": "r6",
-      "title": "Détails balcon traditionnel",
-      "category": "renovation",
-      "description": "Vue rapprochée d'un balcon traditionnel",
-      "image": "/images/gallerie/balcon 2.2.jpg",
-      "date": "2026-03-07"
-    },
-    {
-      "id": "r7",
-      "title": "Équarrissage à la doloire",
-      "category": "renovation",
-      "description": "Taille de pièces de rechange pour charpente ancienne à l'aide d'outils à main d'époque.",
-      "image": "/images/renovation/equarrie (2).jpeg",
-      "date": "2026-04-01"
-    },
-    {
       "id": "r8",
       "title": "Traces d'outils ancestraux",
-      "category": "renovation",
+      "category": "construction",
       "description": "Poutre fraichement équarrie à la hache.",
       "image": "/images/renovation/equarrie 3.jpg",
       "date": "2026-04-03"
@@ -106,59 +98,73 @@
     },
     {
       "id": "r10",
-      "title": "Renovation Charpente Karma",
+      "title": "Renovation Couverture en Bac Acier ",
       "category": "renovation",
-      "description": "Renovation d'une charpente en tôles.",
+      "description": "Couverture en tôles avant.",
       "image": "/images/renovation/karma 1.jpg",
       "date": "2026-05-15"
     },
     {
-      "id": "r11",
-      "title": "Construction chalet en bois",
-      "category": "renovation",
-      "description": ".",
-      "image": "/images/renovation/karma 2.3.jpg",
-      "date": "2026-05-17"
-    },
-    {
       "id": "r12",
-      "title": "Rénovation toiture ",
+      "title": "Renovation Couverture en Bac Acier ",
       "category": "renovation",
-      "description": ".",
+      "description": ".Couverture en tôles après",
       "image": "/images/renovation/karma1.1.jpg",
       "date": "2026-05-14"
     },
     {
-      "id": "r13",
-      "title": "Bardage exterieur",
+      "id": "r11",
+      "title": "Bardage douglas ",
       "category": "renovation",
-      "description": "Pose bardage exterieur en douglas.",
-      "image": "/images/karma-2.3.jpg",
+      "description": "Création bardage en douglas avec extension en bois avec assemblage tradi",
+      "image": "/images/renovation/karma 2.3.jpg",
+      "date": "2026-05-17"
+    },
+    {
+      "id": "r13",
+      "title": "Modification Veranda Ouverte",
+      "category": "renovation",
+      "description": "a partire d'une verande ouverte, l'idee du projet as était de la ferme pour faire un nouveaux espace de vie à l'intérieur de la maison. ",
+      "image": "/images/20251209_103006-1-.jpg",
       "date": "2026-05-16"
     },
     {
-      "id": "r15",
-      "title": "Détail de la liaison de sablière",
+      "id": "r14",
+      "title": "Modification Veranda Ouverte",
       "category": "renovation",
-      "description": ".",
+      "image": "/images/20260424_082611-1-.jpg",
+      "description": "Modification veranda avec structure en bois de douglas avec assemblage traditionnelle, pose menuiserie et pose bardage en douglas "
+    },
+    {
+      "id": "r15",
+      "title": "Modification ferme sous-ouvre",
+      "category": "renovation",
+      "description": "Avant la modification Ferme de maison pour la création ouverture. Utilisation du bois ancien pour maintenir l'originalitè de l'ouvrage.",
       "image": "/images/renovation/reprise 3.jpg",
       "date": "2026-04-14"
     },
     {
-      "id": "r14",
-      "title": "Reprise de charpente sous toiture",
-      "category": "renovation",
-      "description": "Intégration d'un poteau de soutien central et de contrefiches.",
-      "image": "/images/renovation/reprise 1.jpg",
-      "date": "2026-04-12"
-    },
-    {
       "id": "r16",
-      "title": "Modification Ferme",
+      "title": "Modification Ferme sous-ouvre",
       "category": "renovation",
       "description": "Modification Ferme de maison pour creation ouverture pour profiter de l'espace. Utilisation du bois ancien pour maintenir l'originalitè de l'ouvrage.",
       "image": "/images/gallerie/reprise2.jpg",
       "date": "2026-04-13"
+    },
+    {
+      "id": "r14",
+      "title": "Renovation séjour  (avant)",
+      "category": "renovation",
+      "description": "Rénovation d'une séjour avec pose de parquet flottante en bambou et pose lambris en épicéa ",
+      "image": "/images/20260309_100900-1-.jpg",
+      "date": "2026-04-12"
+    },
+    {
+      "id": "r15",
+      "category": "renovation",
+      "title": "Renovation séjour  (aprés)",
+      "description": "Rénovation d'une séjour avec pose de parquet flottante en bambou et pose lambris en épicéa ",
+      "image": "/images/20260321_133421-1-.jpg"
     },
     {
       "id": "r17",
@@ -172,25 +178,33 @@
       "id": "a1",
       "title": "Pergola en bois équarrie  ",
       "category": "atypique",
-      "description": "Pergola en bois de chataigner provenant dans le terrain proche et èquarrie à la hache ",
+      "description": "Pergola en bois de châtaigner  équarrie à la hache ",
       "image": "/images/atypique/DSCF6766.JPG",
       "date": "2026-06-12"
+    },
+    {
+      "id": "a3",
+      "title": "Couverture en tuile écaille émaillée",
+      "category": "atypique",
+      "description": "Conception et pose de toiture en tuiles ecaille emaillèe avec design de fantasie.",
+      "image": "/images/atypique/DSCF6823.JPG",
+      "date": "2026-06-20"
+    },
+    {
+      "id": "c4",
+      "title": "Pergola en Bois équarrie et tuiles écaille",
+      "category": "atypique",
+      "description": "Taille de pièces de rechange pour charpente ancienne à l'aide d'outils à main d'époque.",
+      "image": "/images/20261011_100151-1-.jpg",
+      "date": "2026-04-01"
     },
     {
       "id": "a2",
       "title": "Lucarne de maison",
       "category": "atypique",
-      "description": "Réalisation d'un chiens assis en bois équarrie à la hache. Bois de chataigner provenant de la foret proche.",
+      "description": "Réalisation d'un lucarne en bois équarrie à la hache. Bois de châtaigner provenant de la foret proche.",
       "image": "/images/atypique/DSCF6804.JPG",
       "date": "2026-06-15"
-    },
-    {
-      "id": "a3",
-      "title": "Couverture Equaille emaillè",
-      "category": "atypique",
-      "description": "Conception et pose de toiture en tuiles ecaille emaillèe avec design de fantasie.",
-      "image": "/images/atypique/DSCF6823.JPG",
-      "date": "2026-06-20"
     }
   ]
 }
